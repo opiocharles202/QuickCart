@@ -13,13 +13,16 @@ const Cart = () => {
   return (
     <>
       <Navbar />
-      <div className="flex flex-col md:flex-row gap-10 px-6 md:px-16 lg:px-32 pt-14 mb-20">
+      <div className="flex flex-col md:flex-row gap-10 px-4 md:px-8 lg:px-16 pt-14 mb-20">
         <div className="flex-1">
-          <div className="flex items-center justify-between mb-8 border-b border-gray-500/30 pb-6">
-            <p className="text-2xl md:text-3xl text-gray-500">
-              Your <span className="font-medium text-orange-600">Cart</span>
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 border-b border-gray-200 pb-6">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">Your <span className="text-blue-600">Cart</span></h2>
+              <p className="text-gray-500 mt-2">Review your selected items before checkout</p>
+            </div>
+            <p className="text-lg font-medium text-gray-500 mt-4 md:mt-0 bg-gray-100 px-4 py-1.5 rounded-full w-fit">
+              {getCartCount()} {getCartCount() === 1 ? 'Item' : 'Items'}
             </p>
-            <p className="text-lg md:text-xl text-gray-500/80">{getCartCount()} Items</p>
           </div>
           <div className="overflow-x-auto">
             <table className="min-w-full table-auto">

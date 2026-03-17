@@ -145,6 +145,13 @@ export const productsDummyData = [
       "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/k1oqaslw5tb3ebw01vvj.webp"
     ],
     "category": "Earphone",
+    "colors": ["White", "Silver"],
+    "specs": {
+      "Connectivity": "Bluetooth 5.3",
+      "Battery": "Up to 30 hours with case",
+      "Water Resistance": "IPX4",
+      "Weight": "5.3g per earbud"
+    },
     "date": 1738667236865,
     "__v": 0
   },
@@ -159,6 +166,13 @@ export const productsDummyData = [
       "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/m16coelz8ivkk9f0nwrz.webp"
     ],
     "category": "Headphone",
+    "colors": ["Black", "White Smoke", "Midnight Blue"],
+    "specs": {
+      "Connectivity": "Bluetooth 5.1",
+      "Battery": "Up to 24 hours",
+      "Noise Cancellation": "Active (Acoustic Noise Cancelling)",
+      "Weight": "240g"
+    },
     "date": 1738667310300,
     "__v": 0
   },
@@ -173,6 +187,13 @@ export const productsDummyData = [
       "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/xjd4eprpwqs7odbera1w.webp"
     ],
     "category": "Smartphone",
+    "colors": ["Phantom Black", "Cream", "Green", "Lavender"],
+    "specs": {
+      "Display": "6.1inch Dynamic AMOLED 2X",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Camera": "50MP Wide, 12MP Ultra Wide, 10MP Telephoto",
+      "Battery": "3900 mAh"
+    },
     "date": 1738667366224,
     "__v": 0
   },
@@ -190,48 +211,7 @@ export const productsDummyData = [
     "date": 1738667417511,
     "__v": 0
   },
-  {
-    "_id": "67a1f5ef3f34a77b6dde9150",
-    "userId": "user_2sZFHS1UIIysJyDVzCpQhUhTIhw",
-    "name": "PlayStation 5",
-    "description": "The PlayStation 5 takes gaming to the next level with ultra-HD graphics, a powerful 825GB SSD, and ray tracing technology for realistic visuals. Whether you're into high-action games or immersive storytelling, the PS5 delivers fast loading times, seamless gameplay, and stunning visuals. It's a must-have for any serious gamer looking for the ultimate gaming experience.",
-    "price": 599.99,
-    "offerPrice": 499.99,
-    "image": [
-      "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/dd3l13vfoartrgbvkkh5.webp"
-    ],
-    "category": "Accessories",
-    "date": 1738667503075,
-    "__v": 0
-  },
-  {
-    "_id": "67a1f70c3f34a77b6dde9156",
-    "userId": "user_2sZFHS1UIIysJyDVzCpQhUhTIhw",
-    "name": "Canon EOS R5",
-    "description": "The Canon EOS R5 is a game-changing mirrorless camera with a 45MP full-frame sensor, offering ultra-high resolution and the ability to shoot 8K video. Whether you're capturing professional-quality stills or cinematic video footage, this camera delivers exceptional clarity, speed, and color accuracy. With advanced autofocus and in-body stabilization, the R5 is ideal for photographers and videographers alike.",
-    "price": 4199.99,
-    "offerPrice": 3899.99,
-    "image": [
-      "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/r5h370zuujvrw461c6wy.webp"
-    ],
-    "category": "Camera",
-    "date": 1738667788883,
-    "__v": 0
-  },
-  {
-    "_id": "67a1f7c93f34a77b6dde915a",
-    "userId": "user_2sZFHS1UIIysJyDVzCpQhUhTIhw",
-    "name": "MacBook Pro 16",
-    "description": "The MacBook Pro 16, powered by Apple's M2 Pro chip, offers outstanding performance with 16GB RAM and a 512GB SSD. Whether you're editing high-resolution video, developing software, or multitasking with ease, this laptop can handle the toughest tasks. It features a stunning Retina display with True Tone technology, making it a top choice for professionals in creative industries or anyone who demands premium performance in a portable form.",
-    "price": 2799.99,
-    "offerPrice": 2499.99,
-    "image": [
-      "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/rzri7kytphxalrm9rubd.webp"
-    ],
-    "category": "Laptop",
-    "date": 1738667977644,
-    "__v": 0
-  },
+
   {
     "_id": "67a1f8363f34a77b6dde915c",
     "userId": "user_2sZFHS1UIIysJyDVzCpQhUhTIhw",
@@ -260,20 +240,7 @@ export const productsDummyData = [
     "date": 1738668126660,
     "__v": 0
   },
-  {
-    "_id": "67a1fa4b3f34a77b6dde9166",
-    "userId": "user_2sZFHS1UIIysJyDVzCpQhUhTIhw",
-    "name": "ASUS ROG Zephyrus G16",
-    "description": "The ASUS ROG Zephyrus G16 gaming laptop is powered by the Intel Core i9 processor and features an RTX 4070 GPU, delivering top-tier gaming and performance. With 16GB of RAM and a 1TB SSD, this laptop is designed for gamers who demand extreme power, speed, and storage. Equipped with a stunning 16-inch display, it's built to handle the most demanding titles and applications with ease.",
-    "price": 2199.99,
-    "offerPrice": 1999.99,
-    "image": [
-      "https://raw.githubusercontent.com/avinashdm/gs-images/main/quickcart/wig1urqgnkeyp4t2rtso.webp"
-    ],
-    "category": "Laptop",
-    "date": 1738668619198,
-    "__v": 0
-  }
+
 ]
 
 export const userDummyData = {
